@@ -1,0 +1,14 @@
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\bin\Debug\net8.0\Transmitter.exe
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\bin\Debug\net8.0\Transmitter.deps.json
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\bin\Debug\net8.0\Transmitter.runtimeconfig.json
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\bin\Debug\net8.0\Transmitter.dll
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\bin\Debug\net8.0\Transmitter.pdb
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\obj\Debug\net8.0\Transmitter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\obj\Debug\net8.0\Transmitter.AssemblyInfoInputs.cache
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\obj\Debug\net8.0\Transmitter.AssemblyInfo.cs
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\obj\Debug\net8.0\Transmitter.csproj.CoreCompileInputs.cache
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\obj\Debug\net8.0\Transmitter.dll
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\obj\Debug\net8.0\refint\Transmitter.dll
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\obj\Debug\net8.0\Transmitter.pdb
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\obj\Debug\net8.0\Transmitter.genruntimeconfig.cache
+C:\Users\tbudak\source\repos\Transmitter\Transmitter\obj\Debug\net8.0\ref\Transmitter.dll
