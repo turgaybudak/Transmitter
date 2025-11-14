@@ -500,8 +500,6 @@ C:\Imports\Archive\
 ```
 
 - **Algoritma**: WinZip AES-256
-- **Şifre Karmaşıklığı**: Minimum 12 karakter, özel karakter içermeli
-- **Şifre Yönetimi**: Environment variable veya Azure Key Vault kullanın
 
 ### Hash Doğrulama
 
