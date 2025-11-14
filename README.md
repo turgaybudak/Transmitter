@@ -517,8 +517,7 @@ C:\Imports\Archive\
 
 **Öneriler:**
 - Şifreleri appsettings.json'da saklamayın
-- Azure Key Vault veya Windows Credential Manager kullanın
-- SQL Authentication yerine Windows Authentication tercih edin
+
 
 ---
 
@@ -721,12 +720,6 @@ builder.Services.AddJobSchedulerServices(builder.Configuration);
 - `IImportFormatService` → `JsonImportService`, `CsvImportService`, `FileImportService`
 - `IJobSchedulerService` → `JobSchedulerService`
 - `IHostedService` → `JobSchedulerHostedService`
-
----
-
-## 📄 Lisans
-
-Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.
 
 ---
 
